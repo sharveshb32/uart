@@ -68,3 +68,6 @@ At 6%, the receiver samples the stop bit while D7 is still on the line. Bytes wi
 - No parity bit
 - No FIFO
 - Tested in simulation only
+
+
+https://www.edaplayground.com/x/uGqX
